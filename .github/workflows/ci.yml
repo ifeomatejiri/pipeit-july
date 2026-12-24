@@ -50,7 +50,7 @@ jobs:
           name: pipeit-app-${{ github.sha }}
           path: release/*.zip
           retention-days: 14
-          deploy:
+    deploy:
     name: Deploy and verify live app
     needs: [test, package]
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
